@@ -21,17 +21,20 @@ const translations = {
             "He trabajado en el desarrollo de firmware FPGA para ITER, lógica de seguridad y sistemas de adquisición de alta velocidad, con demostraciones de producto.",
 
         timeline_title: "Trayectoria",
-        timeline_content1: "Ingeniero de Sistemas Embedded – Fusion for Energy",
-        timeline_content2:
-            "Actualidad - 10/2024 : Desarrollo de firmware FPGA (HotRIO, HVPPS, ADCs), comunicación a 1Gbps, lógica FSM y diagnóstico.",
-        timeline_content3: "Ingeniero en sistemas de vehículos eléctricos - Capgemini",
+        timeline_content1: "Ingeniero de Sistemas de Seguridad – M&C Consultores - Grupo Nortia",
+        timeline_content2: 
+            "11/2026 - Actualidad : Integración de sistemas de seguridad electrónica, análisis de cobertura de comunicaciones, desarrollo de mapas interactivos, gestión de CCTV y configuración de centrales de alarma e incendio.",
+        timeline_content3: "Ingeniero de Sistemas Embedded – Fusion for Energy",
         timeline_content4:
-            "10/2023 - 10/2024 : Trabajando con prototipos de vehiculos electricos en testeo de software para Cupra",
-        timeline_content5: "Diseño de una Voltage Contoled Delay Line con Tecnológica CMOS de 65 nm - Cern",
+            "10/2024 - 10/2026 : Desarrollo de firmware FPGA (HotRIO, HVPPS, ADCs), comunicación a 1Gbps, lógica FSM y diagnóstico.",
+        timeline_content5: "Ingeniero en sistemas de vehículos eléctricos - Capgemini",
         timeline_content6:
-            "2023 : Proyecto CERN del departamento de microelectrónica de la UPC que fue mi tesis final de licenciatura.",
-        timeline_content7: "Grado en Ingeniería Electrónica de Telecomunicaciones - UPC",
+            "10/2023 - 10/2024 : Trabajando con prototipos de vehiculos electricos en testeo de software para Cupra",
+        timeline_content7: "Diseño de una Voltage Contoled Delay Line con Tecnológica CMOS de 65 nm - Cern",
         timeline_content8:
+            "2023 : Proyecto CERN del departamento de microelectrónica de la UPC que fue mi tesis final de licenciatura.",
+        timeline_content9: "Grado en Ingeniería Electrónica de Telecomunicaciones - UPC",
+        timeline_content10:
             "2018 - 2023 :Fundamentos de control, electrónica y sistemas embebidos.",
 
         projects_title: "Proyectos",
@@ -68,17 +71,20 @@ const translations = {
             "safety logic, and high-speed data acquisition systems, including product demonstrations.",
 
         timeline_title: "Career",
-        timeline_content1: "Embedded Systems Engineer – Fusion for Energy",
+        timeline_content1: "Systems and Technology Integration Engineer – M&C Consultores",
         timeline_content2:
-            "FPGA firmware development (HotRIO, HVPPS, ADCs), 1Gbps communication, FSM logic and diagnostics.",
-        timeline_content3: "Electric Vehicle Systems Engineer – Capgemini",
+            "11/2026 - Present : Development and integration of monitoring platforms, CCTV and intrusion detection systems, network coverage analysis, technology asset management and on-site technical support.",
+        timeline_content3: "Embedded Systems Engineer – Fusion for Energy",
         timeline_content4:
-            "Working with electric vehicle prototypes, performing software testing for CUPRA.",
-        timeline_content5: "Design of a Voltage Controlled Delay Line in 65 nm CMOS Technology – CERN",
+            "FPGA firmware development (HotRIO, HVPPS, ADCs), 1Gbps communication, FSM logic and diagnostics.",
+        timeline_content5: "Electric Vehicle Systems Engineer – Capgemini",
         timeline_content6:
-            "CERN project within the UPC Microelectronics Department, developed as my final bachelor thesis.",
-        timeline_content7: "Bachelor’s Degree in Telecommunications Electronic Engineering – UPC",
+            "Working with electric vehicle prototypes, performing software testing for CUPRA.",
+        timeline_content7: "Design of a Voltage Controlled Delay Line in 65 nm CMOS Technology – CERN",
         timeline_content8:
+            "CERN project within the UPC Microelectronics Department, developed as my final bachelor thesis.",
+        timeline_content9: "Bachelor’s Degree in Telecommunications Electronic Engineering – UPC",
+        timeline_content10:
             "Fundamentals of control, electronics and embedded systems.",
 
         projects_title: "Projects",
